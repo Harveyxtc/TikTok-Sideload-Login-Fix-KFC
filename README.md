@@ -10,7 +10,7 @@
 **Make login actually work on sideloaded TikTok builds — then make the client behave like the real thing.**
 
 ![iOS](https://img.shields.io/badge/iOS-14%2B-000000?style=flat-square&logo=apple&logoColor=white)
-![Tested](https://img.shields.io/badge/TikTok-46.1.0%20→%2048.2.0-25F4EE?style=flat-square)
+![Tested](https://img.shields.io/badge/TikTok-46.1.0%20→%2048.3.0-25F4EE?style=flat-square)
 ![Certificates](https://img.shields.io/badge/certs-free%20·%20paid%20·%20enterprise-2E77D0?style=flat-square)
 ![Jailbreak](https://img.shields.io/badge/jailbreak-not%20required-6E56CF?style=flat-square)
 
