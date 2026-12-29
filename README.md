@@ -66,7 +66,7 @@ Tested and working on the latest build of TikTok — all versions in between hav
 
 | TikTok version | Status |
 |---|---|
-| **48.2.0** | ✅ latest tested |
+| **48.3.0** | ✅ latest tested |
 | *everything in between* | ✅ all tested |
 | **46.1.0** | ✅ oldest tested |
 
